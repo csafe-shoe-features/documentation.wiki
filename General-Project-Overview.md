@@ -74,9 +74,9 @@ This particular partition isn't great - circles aren't distinguishable from text
 ![Not everything is labeled correctly](labelme-imgs/adidas_circle_pred_correct.png)
 
 
-![unscaled heatmapp - DC](heatmaps/heatmap-quad-4-dc-pure-se-navy_product_7270757_color_9.png)
+![unscaled heatmap - DC](heatmaps/heatmap-quad-4-dc-pure-se-navy_product_7270757_color_9.png)
 
-![unscaled heatmapp - adidas](heatmaps/heatmap-test_image.png)
+![unscaled heatmap - adidas](heatmaps/heatmap-test_image.png)
 
 ![unscaled heatmapp - seychelles](heatmaps/heatmap-text-2-seychelles-slow-down-blush-metallic_product_9017725_color_34700.png)
 
