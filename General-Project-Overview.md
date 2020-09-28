@@ -31,6 +31,13 @@ Examiners have proposed several different schemes to classify or catalog feature
 - Benedict, I., Corke, E., Morgan-Smith, R., Maynard, P., Curran, J. M., Buckleton, J., & Roux, C. (2014). Geographical variation of shoeprint comparison class correspondences. Science and Justice, 54(5), 335–337.
 - Facey, O., Hannah, I., & Rosen, D. (1992). Shoe wear patterns and pressure distribution under feet and shoes, determined by image analysis. Journal of the Forensic Science Society, 32(1), 15–25.
 
+The reasons for using these features for similarity, rather than trying to use them to explicitly ID make/model of each shoe are: 
+
+- Knockoffs have similar tread patterns to name-brand shoes
+- Many shoes have similar tread patterns across brand; the specific variations may not be distinguishable under normal conditions for data collection
+- Unknown shoes can still be classified and assessed
+
+It's a constant problem to keep up with shoe patterns/models - even the most complete databases have about 50K shoes in them, and that is insufficient to handle all of the variations in tread design within models for different sizes and manufacturing batches. In addition, these databases may not handle shoes which aren't marketed in the US/Europe, knock-off brands, and specific types of footwear that may be more common in certain regions (e.g. golf shoes in Florida or heavy-duty snow boots in Alaska). 
 
 ### Example: How class characteristic identification works in practice (and why it's hard)
 
@@ -47,6 +54,19 @@ This shoe might be said to contain:
 In other words, not only are there a number of different characteristics, some of these characteristics occur at different resolutions (the size of the chevrons vs. the circles) and some are even nested within other characteristics.
 
 In addition, there is some ambiguity between how certain features are described - at the toe of the shoe it seems there are X shapes, but in the arch region it seems that there are rectangles with small tick marks bisecting each side. We have no problem accepting that something could be both things, but it is harder to train an algorithm to do this sort of discrimination.
+
+### Class characteristic basis (prev. used)
+
+<table class="featuretable">
+<thead><tr><th style = "width:33%"> Bowtie </th><th style = "width:33%"> Chevron </th><th style = "width:33%"> Circle </th></tr></thead>
+<tr><td><img src="images/class_examples/bowtie_examples.png" alt = "Bowtie examples"/></td><td><img src="images/class_examples/chevron_examples.png" alt = "Chevron examples"/></td><td><img src="images/class_examples/circle_examples.png" alt = "Circle examples"/></td></tr>
+<tr><th> Line </th><th> Polygon </th><th> Quadrilateral </th></tr>
+<tr><td><img src="images/class_examples/line_examples.png" alt = "Line examples"/></td><td><img src="images/class_examples/polygon_examples.png" alt = "Polygon examples"/></td><td><img src="images/class_examples/quad_examples.png" alt = "Quadrilateral examples"/></td></tr>
+<tr><th> Star </th><th> Text </th><th> Triangle </th></tr>
+<tr><td><img src="images/class_examples/star_examples.png" alt = "Star examples"/></td><td><img src="images/class_examples/text_examples.png" alt = "Text examples"/></td><td><img src="images/class_examples/triangle_examples.png" alt = "Triangle examples"/></td></tr>
+</table>
+
+
 
 
 ### Approach to Class Characteristic Identification
