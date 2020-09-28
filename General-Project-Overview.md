@@ -69,14 +69,14 @@ In addition, there is some ambiguity between how certain features are described 
 This particular partition isn't great - circles aren't distinguishable from text, for instance, polygons aren't easily separable from quads, and there are intermediate shapes that aren't quite one thing or another. 
 
 
-![Classes get confusing](labelme-imgs/dc_circle_quad_confusion.png)
+![Classes get confusing](images/labelme-imgs/dc_circle_quad_confusion.png)
 
-![Not everything is labeled correctly](labelme-imgs/adidas_circle_pred_correct.png)
+![Not everything is labeled correctly](images/labelme-imgs/adidas_circle_pred_correct.png)
 
 
-![unscaled heatmap - DC](heatmaps/heatmap-quad-4-dc-pure-se-navy_product_7270757_color_9.png)
+![unscaled heatmap - DC](images/heatmaps/heatmap-quad-4-dc-pure-se-navy_product_7270757_color_9.png)
 
-![unscaled heatmap - adidas](heatmaps/heatmap-test_image.png)
+![unscaled heatmap - adidas](images/heatmaps/heatmap-test_image.png)
 
 ![unscaled heatmapp - seychelles](heatmaps/heatmap-text-2-seychelles-slow-down-blush-metallic_product_9017725_color_34700.png)
 
