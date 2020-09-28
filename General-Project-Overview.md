@@ -78,7 +78,7 @@ This particular partition isn't great - circles aren't distinguishable from text
 
 ![unscaled heatmap - adidas](images/heatmaps/heatmap-test_image.png)
 
-![unscaled heatmapp - seychelles](heatmaps/heatmap-text-2-seychelles-slow-down-blush-metallic_product_9017725_color_34700.png)
+![unscaled heatmapp - seychelles](images/heatmaps/heatmap-text-2-seychelles-slow-down-blush-metallic_product_9017725_color_34700.png)
 
 
 ### Approach to Class Characteristic Identification
