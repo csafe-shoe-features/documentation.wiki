@@ -17,11 +17,68 @@ Some characteristics, such as wear patterns, have elements of both class and ind
 
 This project is concerned with class characteristics. Specifically, we're interested in tread patterns and features. 
 
+
+
+## Class Characteristic Classification
+
+Tread features are usually determined by examiners using broad geometric descriptors, at least wheen examiners are doing the initial classification. There are many different algorithms which do not use human-understandable features for shoe encoding; these algorithms have not gained much traction because examiners don't necessarily trust how they work. 
+
+> Any solution we come up with has to be explainable to forensic examiners, who are often math-shy.
+
 Examiners have proposed several different schemes to classify or catalog features on shoes and/or to use class characteristics to differentiate shoes 
 
 - Gross, S., Jeppesen, D., & Neumann, C. (2013). The variability and significance of class characteristics in footwear impressions. Journal of Forensic Identification, 63(3), 332.
 - Benedict, I., Corke, E., Morgan-Smith, R., Maynard, P., Curran, J. M., Buckleton, J., & Roux, C. (2014). Geographical variation of shoeprint comparison class correspondences. Science and Justice, 54(5), 335–337.
 - Facey, O., Hannah, I., & Rosen, D. (1992). Shoe wear patterns and pressure distribution under feet and shoes, determined by image analysis. Journal of the Forensic Science Society, 32(1), 15–25.
+
+
+### Example: How class characteristic identification works in practice (and why it's hard)
+
+![Image of a shoe print](images/database_60.png)
+
+This shoe might be said to contain:
+- circles (ball of the foot)
+- parallel curved lines (ball of the foot)
+- a logo (arch)
+- quadrilaterals (heel)
+- chevrons (heel)
+- X shapes (throughout) - could also be referred to as quadrilaterals
+
+In other words, not only are there a number of different characteristics, some of these characteristics occur at different resolutions (the size of the chevrons vs. the circles) and some are even nested within other characteristics.
+
+In addition, there is some ambiguity between how certain features are described - at the toe of the shoe it seems there are X shapes, but in the arch region it seems that there are rectangles with small tick marks bisecting each side. We have no problem accepting that something could be both things, but it is harder to train an algorithm to do this sort of discrimination.
+
+
+### Approach to Class Characteristic Identification
+
+Past work:
+
+- Convolutional Neural Networks: use a pre-trained CNN, train a new classifier to take advantage of the features it recognizes. (CoNNOR model - Convolutional neural network for outsole recognition)
+    - Could only work with 256x256 px chunks
+    - Shoe divided up into chunks by an outside script, each chunk was classified separately
+    - We used VGG16, but there are [many other architectures](https://towardsdatascience.com/various-types-of-convolutional-neural-network-8b00c9a08a1b)
+
+- Fast-RCNNs: use a pre-trained RCNN to propose regions of a shoe that have characteristics, then identify which characteristics are in that region.
+    - Whole shoe scaled to a specific input size; individual regions proposed and identified
+    - Capable of using context to merge proposal regions
+    - For each feature, produces a bounding box
+    
+    - [Here is an explanation of the difference between different types of FR-CNNs](https://towardsdatascience.com/r-cnn-fast-r-cnn-faster-r-cnn-yolo-object-detection-algorithms-36d53571365e)
+    
+    - We didn't get very far with this but not because the method wasn't useful.
+
+Other approaches not yet tried:
+
+- Texture based segmentation
+    - not all features are single instances - often, they're textures that tile a region of the shoe. If we can separate out those regions, we could use that as a feature as well.
+
+- FCNN - fully convolutional neural networks - capable of taking an input image of any size and classifying the output on a pixel-by-pixel basis. Usually used for figure/ground separation, texture segmentation, etc.
+    - [FCNNs for image segmentation](https://leonardoaraujosantos.gitbook.io/artificial-inteligence/machine_learning/deep_learning/image_segmentation)
+    
+
+***
+
+There are lots of approaches to shoe matching that hinge on non-human-interpretable features. The challenge is in having the computer identify features in a way that a human might label them. Even with training data, that gets tricky. 
 
 
 
@@ -30,4 +87,12 @@ Other references for consideration:
 - Cervelli, F., Dardi, F., & Carrato, S. (n.d.). A Translational And Rotational Invariant Descriptor For Automatic Footwear Retrieval Of Real Cases Shoe Marks. 1665–1669.
 
 - Bodziak, W. J. (1986). Manufacturing processes for athletic shoe outsoles and their significance in the examination of footwear impression evidence. Journal of Forensic Science, 31(1), 153–176.
+
+
+
+
+
+#
+
+
 
