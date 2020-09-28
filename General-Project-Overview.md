@@ -66,7 +66,19 @@ In addition, there is some ambiguity between how certain features are described 
 <tr><td><img src="images/class_examples/star_examples.png" alt = "Star examples"/></td><td><img src="images/class_examples/text_examples.png" alt = "Text examples"/></td><td><img src="images/class_examples/triangle_examples.png" alt = "Triangle examples"/></td></tr>
 </table>
 
+This particular partition isn't great - circles aren't distinguishable from text, for instance, polygons aren't easily separable from quads, and there are intermediate shapes that aren't quite one thing or another. 
 
+
+![Classes get confusing](labelme-imgs/dc_circle_quad_confusion.png)
+
+![Not everything is labeled correctly](labelme-imgs/adidas_circle_pred_correct.png)
+
+
+![unscaled heatmapp - DC](heatmaps/heatmap-quad-4-dc-pure-se-navy_product_7270757_color_9.png)
+
+![unscaled heatmapp - adidas](heatmaps/heatmap-test_image.png)
+
+![unscaled heatmapp - seychelles](heatmaps/heatmap-text-2-seychelles-slow-down-blush-metallic_product_9017725_color_34700.png)
 
 
 ### Approach to Class Characteristic Identification
