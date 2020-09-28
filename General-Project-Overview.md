@@ -81,6 +81,9 @@ This particular partition isn't great - circles aren't distinguishable from text
 ![unscaled heatmapp - seychelles](images/heatmaps/heatmap-text-2-seychelles-slow-down-blush-metallic_product_9017725_color_34700.png)
 
 
+Any basis we use should be (at least ideally) something that the model can predict accurately. So we should operationally define what the characteristics mean in a way that is able to accommodate most geometric objects which are part of common brand patterns (e.g. DC shoes, adidas). Ideally, we'd also have features that are mutually exclusive, but that may or may not work out. 
+
+
 ### Approach to Class Characteristic Identification
 
 Past work:
