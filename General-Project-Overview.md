@@ -17,6 +17,11 @@ Some characteristics, such as wear patterns, have elements of both class and ind
 
 This project is concerned with class characteristics. Specifically, we're interested in tread patterns and features. 
 
+***
+References: 
+
+- Bodziak, W. J. (1986). Manufacturing processes for athletic shoe outsoles and their significance in the examination of footwear impression evidence. Journal of Forensic Science, 31(1), 153–176.
+
 
 
 ## Class Characteristic Classification
@@ -66,7 +71,8 @@ In addition, there is some ambiguity between how certain features are described 
 <tr><td><img src="images/class_examples/star_examples.png" alt = "Star examples"/></td><td><img src="images/class_examples/text_examples.png" alt = "Text examples"/></td><td><img src="images/class_examples/triangle_examples.png" alt = "Triangle examples"/></td></tr>
 </table>
 
-This particular partition isn't great - circles aren't distinguishable from text, for instance, polygons aren't easily separable from quads, and there are intermediate shapes that aren't quite one thing or another. 
+<details><summary>
+This particular partition isn't great - circles aren't distinguishable from text, for instance, polygons aren't easily separable from quads, and there are intermediate shapes that aren't quite one thing or another. </summary>
 
 
 ![Classes get confusing](images/labelme-imgs/dc_circle_quad_confusion.png)
@@ -79,12 +85,12 @@ This particular partition isn't great - circles aren't distinguishable from text
 ![unscaled heatmap - adidas](images/heatmaps/heatmap-test_image.png)
 
 ![unscaled heatmapp - seychelles](images/heatmaps/heatmap-text-2-seychelles-slow-down-blush-metallic_product_9017725_color_34700.png)
-
+</details>
 
 Any basis we use should be (at least ideally) something that the model can predict accurately. So we should operationally define what the characteristics mean in a way that is able to accommodate most geometric objects which are part of common brand patterns (e.g. DC shoes, adidas). Ideally, we'd also have features that are mutually exclusive, but that may or may not work out. 
 
 
-### Approach to Class Characteristic Identification
+### Approaches to Class Characteristic Identification
 
 Past work:
 
@@ -110,24 +116,116 @@ Other approaches not yet tried:
 - FCNN - fully convolutional neural networks - capable of taking an input image of any size and classifying the output on a pixel-by-pixel basis. Usually used for figure/ground separation, texture segmentation, etc.
     - [FCNNs for image segmentation](https://leonardoaraujosantos.gitbook.io/artificial-inteligence/machine_learning/deep_learning/image_segmentation)
     
+    
+Additional tools that may be useful:
+
+- contrast correction (basic image processing)
+
+- edge detection (basic image processing)
+
+- remove color and other auxiliary features that don't show up in footprints
+
+- profiling shoe types based solely on the outline around the shoe?
+
+
 
 ***
 
 There are lots of approaches to shoe matching that hinge on non-human-interpretable features. The challenge is in having the computer identify features in a way that a human might label them. Even with training data, that gets tricky. 
 
 
-
 Other references for consideration: 
 
 - Cervelli, F., Dardi, F., & Carrato, S. (n.d.). A Translational And Rotational Invariant Descriptor For Automatic Footwear Retrieval Of Real Cases Shoe Marks. 1665–1669.
 
-- Bodziak, W. J. (1986). Manufacturing processes for athletic shoe outsoles and their significance in the examination of footwear impression evidence. Journal of Forensic Science, 31(1), 153–176.
+
+# Challenges in Shoe Research
+
+1. No database of all shoes    
+Shoes are released by thousands of different companies, in many different countries. Even brands that have existed for a long time change the tread patterns of their models occasionally (Converse may be an exception here). So a tread pattern from a shoe made in 2009 may be very diffeerent from the same model released in 2010; it may also be different between two shoes of the same model but different sizes released at the same time.
+
+2. No way to see which shoes are actually worn in the population    
+Even if you could monitor all of the shoes purchased in a local area, people buy shoes online or leave the area, buy shoes, and then bring them back. There is no easy way to track which shoes are purchased... and even if you could do that, it still wouldn't tell you which shoes are commonly worn. So it's incredibly hard to get the denominator in a random match probability, because it is hard to assess which shoes are worn or owned by the general public.
+
+In addition, the shoes worn in a population are likely to be different based on geography, even in a hyper-local area. The shoes people wear around the capitol building in Lincoln are likely very different than those worn on campus (even the shoes worn on City campus are likely different than those on East campus). So this is a hyper-local spatial problem.
+
+3. Identifying shoe brands is difficult    
+Because of (1), it is hard to take a print (or even a shoe in some cases) and determine what the make/model of the shoe might be. What we can do, however, is to go off of the design elements and determine a set of similar shoes - shoes which have similar design elements and thus might be associated with similar prints. This isn't definitive, but it does at least provide some information. 
+
+The next problem, then, is that we don't have any way to collect data about the class characteristics of shoes from the local population. So, if we design a scanner that will collect that information, then we may be able to get traction on the population of shoes in a local area.
 
 
+# Engineering and Scanner Design
+
+Main Engineering concerns - 
+
+- destruction proof
+
+- weather resistant - temperature, ground movement, etc.
+
+- privacy protection (extremely out of focus past 6" from surface)
+
+- nonslip surface
+
+- image quality
+
+- ideally, picture of shoe sole and side of the shoe simultaneously.
+
+<details><summary>Initial prototype</summary>
+![Prototype scanner](images/prototype/20190328_152218.jpg)
+
+![Prototype scanner](images/prototype/20190328_152239.jpg)
+
+![Shoe image from the prototype scanner](images/prototype/GOPR1231-blur-enhance.JPG)
+
+</details>
+
+<details><summary>What shoes actually look like under the different materials which may be used</summary>
+
+Glass
+
+![Glass, actual scanner](images/prototype/actual_shoe_scanner_img1_glass.jpg)
+![Glass, actual scanner](images/prototype/actual_shoe_scanner_img2_glass.jpg)
 
 
+Thick acrylic
 
-#
+![Thick acrylic, actual scanner](images/prototype/actual_shoe_scanner_img1_thick_acrylic.jpg)
+![Thick acrylic, actual scanner](images/prototype/actual_shoe_scanner_img2_thick_acrylic.jpg)
+
+These are worst-case-scenario pictures - uncontrolled lighting/glare, scuffs, etc.
+
+![This is a more recent picture - not sure what's going on here, but it's at least more promising quality-wise](images/prototype/shoe_scanner_july2020.jpg)
+</details>
 
 
+# General project dynamics/skills
 
+This project requires an interesting set of skills/abilities:
+
+- combine thinking about how you perceive something with algorithm design
+
+- think in both practical terms and in algorithms
+
+- communication with practitioners, engineers, and statisticians is important
+
+- thinking in (modular) pipeline form: step 1, step 2, etc., so that certain modules can be swapped in or out as necessary
+
+- strong programming skills in R or python (ideally both)
+
+
+Traits I look for in students:
+
+- out of the box ideas to hard problems
+
+- resilience
+
+- good communication
+
+- being able to ask for help when you need it
+
+- writing documentation + code
+
+- focus on reproducibility and maintainability of code/software
+
+These are very high-level objectives that I try to work towards myself, but I've also noticed that students I work successfully with tend to have most of these traits in some form or another.
