@@ -1,5 +1,5 @@
 Welcome to the documentation wiki!
 
-[General Project Overview](General-Project-Overview.md)
+[General Project Overview](General-Project-Overview)
 
-[Statistical Pipeline](Statistical-pipeline.md)
+[Statistical Pipeline](Statistical-pipeline)
