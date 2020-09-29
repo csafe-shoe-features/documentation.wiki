@@ -4,6 +4,7 @@
 
 - understand the variability in shoe class characteristics over variables like time, location, weather, and population
 
+- (2nd stage) compare class characteristics across populations/locations
 
 # Shoe Features
 
@@ -35,6 +36,11 @@ Examiners have proposed several different schemes to classify or catalog feature
 - Gross, S., Jeppesen, D., & Neumann, C. (2013). The variability and significance of class characteristics in footwear impressions. Journal of Forensic Identification, 63(3), 332.
 - Benedict, I., Corke, E., Morgan-Smith, R., Maynard, P., Curran, J. M., Buckleton, J., & Roux, C. (2014). Geographical variation of shoeprint comparison class correspondences. Science and Justice, 54(5), 335–337.
 - Facey, O., Hannah, I., & Rosen, D. (1992). Shoe wear patterns and pressure distribution under feet and shoes, determined by image analysis. Journal of the Forensic Science Society, 32(1), 15–25.
+- Hamm, E. D. (1989). The individuality of class characteristics in Converse All-Star footwear. Journal of Forensic Identification, 39(5), 277–292.
+- Parent, Sandy. (n.d.). Significance of Class association of Shoe Prints. https://www.slideserve.com/ayasha/significance-of-class-association-of-shoe-prints
+- Wahdan, T., Abandah, G. A., Seyam, A., Awwad, A., & Shdaifat, I. (n.d.). Tire Type Recognition Through Treads Pattern Recognition and Dot Code OCR.
+- Wilson, H. D. (2012). Comparison of the individual characteristics in the outsoles of thirty-nine pairs of Adidas Supernova Classic shoes. Journal of Forensic Identification, 62(3), 194.
+
 
 The reasons for using these features for similarity, rather than trying to use them to explicitly ID make/model of each shoe are: 
 
