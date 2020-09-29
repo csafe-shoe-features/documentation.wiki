@@ -171,8 +171,9 @@ Shoes are released by thousands of different companies, in many different countr
 3. Identifying shoe brands is difficult    
 Because of (1), it is hard to take a print (or even a shoe in some cases) and determine what the make/model of the shoe might be. What we can do, however, is to go off of the design elements and determine a set of similar shoes - shoes which have similar design elements and thus might be associated with similar prints. This isn't definitive, but it does at least provide some information. 
 
-The next problem, then, is that we don't have any way to collect data about the class characteristics of shoes from the local population. So, if we design a scanner that will collect that information, then we may be able to get traction on the population of shoes in a local area.
+4. Collecting this data has been historically very labor intensive - researchers go to a public place (parks, the DMV) and ask nicely to collect prints from everyone present. Then they catalog the class characteristics of each print manually. To get multiple locations, times, etc. is extremely costly. 
 
+What if we could automate that process? Collect the data using a scanner (e.g. like license plate readers on highways) and then automatically "read" the shoe print for class characteristics? If we could do that, we could probably get enough data to make progress on the statistical issues. 
 
 # Engineering and Scanner Design
 
