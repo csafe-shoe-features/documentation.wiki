@@ -38,7 +38,7 @@ It is likely that this step will require several different neural network models
     - wear patterns (later in the project)
     
 Issue | photo | photo 
------ | ----- | ----- 
+-------------- | ----- | ----- 
 The same model may come in many different colors | ![](images/same-model/adidas-gamecourt-footwear-white-shock-cyan-matte-silver_product_9152357_color_788789.jpg)  | ![](images/same-model/adidas-gamecourt-multicourt-collegiate-navy-footwear-white-hi-res-yellow_product_9152340_color_787413.jpg)  
 The same model comes in different sizes with diff features | ![](images/same-model/converse-chuck-taylor-all-star-core-ox-black_product_108000_color_3.png)  | ![](images/same-model/converse-kids-chuck-taylor-all-star-2v-sparkle-ox-infant-toddler-mouse-enamel-red-white_product_9151870_color_788551.png)
 It's hard to see texture on very dark/light colored shoe sole regions | ![](images/same-model/new-balance-fresh-foam-zante-v4-ice-blue-pigment_product_8990306_color_764843.jpg)
