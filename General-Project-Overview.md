@@ -18,10 +18,24 @@ Some characteristics, such as wear patterns, have elements of both class and ind
 
 This project is concerned with class characteristics. Specifically, we're interested in tread patterns and features. 
 
-***
-References: 
+<details><summary>
+References</summary>
 
-- Bodziak, W. J. (1986). Manufacturing processes for athletic shoe outsoles and their significance in the examination of footwear impression evidence. Journal of Forensic Science, 31(1), 153–176.
+- Bodziak, W. J. (2000). Footwear Impression Evidence: Detection, Recovery, and Examination. CRC Press.
+- Champod, C., Voisard, R., & Girod, A. (2000). A statistical study of air bubbles on athletic shoesoles. Forensic Science International, 109(2), 105–123.
+- Gross, S., Jeppesen, D., & Neumann, C. (2013). The variability and significance of class characteristics in footwear impressions. Journal of Forensic Identification, 63(3), 332.
+- Hamm, E. D. (1989). The individuality of class characteristics in Converse All-Star footwear. Journal of Forensic Identification, 39(5), 277–292.
+- Hancock, S., Morgan-Smith, R., & Buckleton, J. (2012). The interpretation of shoeprint comparison class correspondences. Science and Justice, 52(4), 243–248.
+- Jay, C., & Grubb, M. (1985). Defects in Polyurethane-soled Athletic Shoes—Their Importance to the Shoeprint Examiner. Journal of the Forensic Science Society, 25(3), 233–238.
+- Kaye, D. H. (2012). LIKELIHOODISM, BAYESIANISM, AND A PAIR OF SHOES. Jurimetrics, 53(1), 1–9. JSTOR.
+- Koehler, J. J. (2011). If the Shoe Fits They Might Acquit: The Value of Forensic Science Testimony. Journal of Empirical Legal Studies, 8(s1), 21–48. https://doi.org/10.1111/j.1740-1461.2011.01225.x
+- Music, D. K., & Bodziak, W. J. (1988). Evaluation of the air bubbles present in polyurethane shoe outsoles as applicable in footwear impression comparisons. Journal of Forensic Science, 33(5), 1185–1197.
+- Petraco, N. D., Gambino, C., Kubic, T. A., Olivio, D., & Petraco, N. (2010). Statistical discrimination of footwear: A method for the comparison of accidentals on shoe outsoles inspired by facial recognition techniques. Journal of Forensic Sciences, 55(1), 34–41.
+- R. J. Davis. (1981). An Intelligence Approach to Footwear Marks and Toolmarks. Journal of the Forensic Science Society, 21(3), 183–193.
+- Scientific Working Group for Shoeprint and Tire Tread Evidence. (2013). Range of Conclusions Standard for Footwear and Tire Impression Examinations (No. 10). https://www.nist.gov/sites/default/files/documents/2016/10/26/swgtread_10_range_of_conclusions_standard_for_footwear_and_tire_impression_examinations_201303.pdf
+- Vernon, W., Parry, A., & Potter, M. (1999). Moving Towards Consensus: The First Draft of an Evaluative Instrumental Grid to Interpret Shoe Wear Patterns. Journal of Forensic Identification, 42(2), 142–173.
+- Wilson, H. D. (2012). Comparison of the individual characteristics in the outsoles of thirty-nine pairs of Adidas Supernova Classic shoes. Journal of Forensic Identification, 62(3), 194.
+</details>
 
 
 
