@@ -31,7 +31,7 @@ Tread features are usually determined by examiners using broad geometric descrip
 
 > Any solution we come up with has to be explainable to forensic examiners, who are often math-shy.
 
-Examiners have proposed several different schemes to classify or catalog features on shoes and/or to use class characteristics to differentiate shoes 
+<details><summary>Examiners have proposed several different schemes to classify or catalog features on shoes and/or to use class characteristics to differentiate shoes </details>
 
 - Gross, S., Jeppesen, D., & Neumann, C. (2013). The variability and significance of class characteristics in footwear impressions. Journal of Forensic Identification, 63(3), 332.
 - Benedict, I., Corke, E., Morgan-Smith, R., Maynard, P., Curran, J. M., Buckleton, J., & Roux, C. (2014). Geographical variation of shoeprint comparison class correspondences. Science and Justice, 54(5), 335–337.
@@ -40,7 +40,7 @@ Examiners have proposed several different schemes to classify or catalog feature
 - Parent, Sandy. (n.d.). Significance of Class association of Shoe Prints. https://www.slideserve.com/ayasha/significance-of-class-association-of-shoe-prints
 - Wahdan, T., Abandah, G. A., Seyam, A., Awwad, A., & Shdaifat, I. (n.d.). Tire Type Recognition Through Treads Pattern Recognition and Dot Code OCR.
 - Wilson, H. D. (2012). Comparison of the individual characteristics in the outsoles of thirty-nine pairs of Adidas Supernova Classic shoes. Journal of Forensic Identification, 62(3), 194.
-
+</summary>
 
 The reasons for using these features for similarity, rather than trying to use them to explicitly ID make/model of each shoe are: 
 
@@ -139,11 +139,24 @@ Additional tools that may be useful:
 
 There are lots of approaches to shoe matching that hinge on non-human-interpretable features. The challenge is in having the computer identify features in a way that a human might label them. Even with training data, that gets tricky. 
 
+<details><summary>
+Various automated approaches/references </summary>
 
-Other references for consideration: 
-
+- Alexander, A., Bouridane, A., & Crookes, D. (1999). Automatic classification and recognition of shoeprints. Image Processing And Its Applications, 1999. Seventh International Conference on (Conf. Publ. No. 465), 2, 638–641 vol.2. https://doi.org/10.1049/cp:19990401
+- AlGarni, G., & Hamiane, M. (2008). A novel technique for automatic shoeprint image retrieval. Forensic Science International, 181(1–3), 10–14. https://doi.org/10.1016/j.forsciint.2008.07.004
 - Cervelli, F., Dardi, F., & Carrato, S. (n.d.). A Translational And Rotational Invariant Descriptor For Automatic Footwear Retrieval Of Real Cases Shoe Marks. 1665–1669.
-
+- Chazal, P. de, Flynn, J., & Reilly, R. B. (2005). Automated processing of shoeprint images based on the Fourier transform for use in forensic science. IEEE Transactions on Pattern Analysis and Machine Intelligence, 27(3), 341–350. https://doi.org/10.1109/TPAMI.2005.48
+- Kong, B., Supancic, J., Ramanan, D., & Fowlkes, C. (2017). Cross-Domain Forensic Shoeprint Matching. British Machine Vision Conference, 17.
+- Kong, B., Supancic, J., Ramanan, D., & Fowlkes, C. C. (2019). Cross-Domain Image Matching with Deep Feature Maps. International Journal of Computer Vision. https://doi.org/10.1007/s11263-018-01143-3
+- Kortylewski, A. (n.d.). Model-based Image Analysis for Forensic Shoe Print Recognition. 124.
+- Lai, M.-Y., & Wang, L.-L. (2008). Automatic shoe-pattern boundary extraction by image-processing techniques. Robotics and Computer-Integrated Manufacturing, 24(2), 217–227. https://doi.org/10.1016/j.rcim.2006.10.005
+- Luostarinen, T., & Lehmussola, A. (2014). Measuring the Accuracy of Automatic Shoeprint Recognition Methods. Journal of Forensic Sciences, 59(6), 1627–1634. https://doi.org/10.1111/1556-4029.12474
+- Pavlou, M., & Allinson, N. M. (2006). Automatic extraction and classification of footwear patterns. International Conference on Intelligent Data Engineering and Automated Learning, 721–728.
+- Rathinavel, S., & Arumugam, S. (2011). Full Shoe Print Recognition based on Pass Band DCT and Partial Shoe Print Identification using Overlapped Block Method for Degraded Images. International Journal of Computer Applications, 26(8), 16–21. https://doi.org/10.5120/3126-4301
+- Xiao, R., & Shi, P. (2008). Computerized Matching of Shoeprints Based on Sole Pattern. In S. N. Srihari & K. Franke (Eds.), Computational Forensics (Vol. 5158, pp. 96–104). Springer Berlin Heidelberg. https://doi.org/10.1007/978-3-540-85303-9_9
+- Zhang, L., & Allinson, N. (2005). Automatic shoeprint retrieval system for use in forensic investigations. UK Workshop On Computational Intelligence, 99.
+- Zhang, Y., Fu, H., Dellandréa, E., & Chen, L. (2017). Adapting Convolutional Neural Networks on the Shoeprint Retrieval for Forensic Use. In J. Zhou, Y. Wang, Z. Sun, Y. Xu, L. Shen, J. Feng, S. Shan, Y. Qiao, Z. Guo, & S. Yu (Eds.), Biometric Recognition (pp. 520–527). Springer International Publishing.
+</details>
 
 # Challenges in Shoe Research
 
