@@ -144,10 +144,10 @@ Other references for consideration:
 1. No database of all shoes    
 Shoes are released by thousands of different companies, in many different countries. Even brands that have existed for a long time change the tread patterns of their models occasionally (Converse may be an exception here). So a tread pattern from a shoe made in 2009 may be very diffeerent from the same model released in 2010; it may also be different between two shoes of the same model but different sizes released at the same time.
 
-2. No way to see which shoes are actually worn in the population    
-Even if you could monitor all of the shoes purchased in a local area, people buy shoes online or leave the area, buy shoes, and then bring them back. There is no easy way to track which shoes are purchased... and even if you could do that, it still wouldn't tell you which shoes are commonly worn. So it's incredibly hard to get the denominator in a random match probability, because it is hard to assess which shoes are worn or owned by the general public.
+2. No way to see which shoes are actually worn in the population
+    - Even if you could monitor all of the shoes purchased in a local area, people buy shoes online or leave the area, buy shoes, and then bring them back. There is no easy way to track which shoes are purchased... and even if you could do that, it still wouldn't tell you which shoes are commonly worn. So it's incredibly hard to get the denominator in a random match probability, because it is hard to assess which shoes are worn or owned by the general public.
 
-In addition, the shoes worn in a population are likely to be different based on geography, even in a hyper-local area. The shoes people wear around the capitol building in Lincoln are likely very different than those worn on campus (even the shoes worn on City campus are likely different than those on East campus). So this is a hyper-local spatial problem.
+    - The shoes worn in a population are likely to be different based on geography, even in a hyper-local area. The shoes people wear around the capitol building in Lincoln are likely very different than those worn on campus (even the shoes worn on City campus are likely different than those on East campus). So this is a hyper-local spatial problem.
 
 3. Identifying shoe brands is difficult    
 Because of (1), it is hard to take a print (or even a shoe in some cases) and determine what the make/model of the shoe might be. What we can do, however, is to go off of the design elements and determine a set of similar shoes - shoes which have similar design elements and thus might be associated with similar prints. This isn't definitive, but it does at least provide some information. 
