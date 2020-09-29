@@ -45,7 +45,7 @@ Tread features are usually determined by examiners using broad geometric descrip
 
 > Any solution we come up with has to be explainable to forensic examiners, who are often math-shy.
 
-<details><summary>Examiners have proposed several different schemes to classify or catalog features on shoes and/or to use class characteristics to differentiate shoes </details>
+<details><summary>Examiners have proposed several different schemes to classify or catalog features on shoes and/or to use class characteristics to differentiate shoes</summary> 
 
 - Gross, S., Jeppesen, D., & Neumann, C. (2013). The variability and significance of class characteristics in footwear impressions. Journal of Forensic Identification, 63(3), 332.
 - Benedict, I., Corke, E., Morgan-Smith, R., Maynard, P., Curran, J. M., Buckleton, J., & Roux, C. (2014). Geographical variation of shoeprint comparison class correspondences. Science and Justice, 54(5), 335–337.
@@ -54,7 +54,7 @@ Tread features are usually determined by examiners using broad geometric descrip
 - Parent, Sandy. (n.d.). Significance of Class association of Shoe Prints. https://www.slideserve.com/ayasha/significance-of-class-association-of-shoe-prints
 - Wahdan, T., Abandah, G. A., Seyam, A., Awwad, A., & Shdaifat, I. (n.d.). Tire Type Recognition Through Treads Pattern Recognition and Dot Code OCR.
 - Wilson, H. D. (2012). Comparison of the individual characteristics in the outsoles of thirty-nine pairs of Adidas Supernova Classic shoes. Journal of Forensic Identification, 62(3), 194.
-</summary>
+</details>
 
 The reasons for using these features for similarity, rather than trying to use them to explicitly ID make/model of each shoe are: 
 
